@@ -44,9 +44,9 @@ git lfs pull
 | xpostag | form pos tag |
 | freq | form raw frequency |
 | corpus_size | corpus size (total frequency) |
-| lemma_freq | lemma raw frequency |
-| lfpm10 | log10 form frequency per million |
-| llfpm10 | log10 lemma frequency per million |
+| lemma_freq | lemma raw frequency **for lemma spellings; "vár" (castle) and "vár" (wait) summed** |
+| lfpm10 | log10 form frequency per **ten million** |
+| llfpm10 | log10 lemma frequency per **ten million** |
 | form_length | nchar form |
 | form_syl_count | n vowels form |
 | lemma_length | nchar lemma |
